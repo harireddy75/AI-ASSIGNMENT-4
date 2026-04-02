@@ -1,0 +1,15 @@
+{
+  "variables": ["WA", "NT", "SA", "Queensland", "NSW", "V", "T"],
+
+  "neighbors": {
+    "WA":         ["NT", "SA"],
+    "NT":         ["WA", "SA", "Queensland"],
+    "SA":         ["WA", "NT", "Queensland", "NSW", "V"],
+    "Queensland": ["NT", "SA", "NSW"],
+    "NSW":        ["SA", "Queensland", "V"],
+    "V":          ["SA", "NSW"],
+    "T":          []
+  },
+
+  "colors": ["Red", "Green", "Blue"]
+}

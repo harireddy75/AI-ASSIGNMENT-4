@@ -1,0 +1,19 @@
+{
+  "puzzles": [
+    {
+      "name": "Classic: SEND + MORE = MONEY  (Fig 5.2a)",
+      "addends": ["SEND", "MORE"],
+      "result":  "MONEY"
+    },
+    {
+      "name": "TWO + TWO = FOUR",
+      "addends": ["TWO", "TWO"],
+      "result":  "FOUR"
+    },
+    {
+      "name": "BASE + BALL = GAMES",
+      "addends": ["BASE", "BALL"],
+      "result":  "GAMES"
+    }
+  ]
+}

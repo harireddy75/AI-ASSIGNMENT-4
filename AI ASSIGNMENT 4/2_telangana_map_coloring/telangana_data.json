@@ -1,0 +1,50 @@
+{
+  "districts": [
+    "Adilabad", "Kumurambheem Asifabad", "Mancherial", "Nirmal",
+    "Nizamabad", "Jagtial", "Peddapalli", "Karimnagar", "Rajanna Sircilla",
+    "Kamareddy", "Medak", "Siddipet", "Jangaon", "Mulugu",
+    "Bhadradri Kothagudem", "Mahabubabad", "Khammam", "Suryapet",
+    "Nalgonda", "Yadadri Bhuvangiri", "Hyderabad", "Rangareddy",
+    "Medchal Malkajgiri", "Sangareddy", "Vikarabad", "Mahabubnagar",
+    "Narayanpet", "Jogulamba Gadwal", "Wanaparthy", "Nagarkurnool",
+    "Naryaraopet (Narayanpet)", "Jayshankar Bhupalpally", "Hanamkonda"
+  ],
+
+  "neighbors": {
+    "Adilabad":                  ["Kumurambheem Asifabad", "Nirmal", "Mancherial"],
+    "Kumurambheem Asifabad":     ["Adilabad", "Mancherial"],
+    "Mancherial":                ["Adilabad", "Kumurambheem Asifabad", "Jagtial", "Peddapalli", "Jayshankar Bhupalpally"],
+    "Nirmal":                    ["Adilabad", "Nizamabad", "Kamareddy", "Jagtial"],
+    "Nizamabad":                 ["Nirmal", "Kamareddy", "Medak"],
+    "Jagtial":                   ["Nirmal", "Mancherial", "Karimnagar", "Rajanna Sircilla", "Peddapalli"],
+    "Peddapalli":                ["Mancherial", "Jagtial", "Karimnagar", "Jayshankar Bhupalpally"],
+    "Karimnagar":                ["Jagtial", "Peddapalli", "Rajanna Sircilla", "Siddipet", "Jayshankar Bhupalpally", "Hanamkonda"],
+    "Rajanna Sircilla":          ["Jagtial", "Karimnagar", "Siddipet"],
+    "Kamareddy":                 ["Nirmal", "Nizamabad", "Medak", "Sangareddy"],
+    "Medak":                     ["Nizamabad", "Kamareddy", "Sangareddy", "Medchal Malkajgiri", "Siddipet"],
+    "Siddipet":                  ["Medak", "Rajanna Sircilla", "Karimnagar", "Jangaon", "Hanamkonda", "Yadadri Bhuvangiri", "Medchal Malkajgiri"],
+    "Jangaon":                   ["Siddipet", "Hanamkonda", "Mahabubabad", "Mulugu", "Yadadri Bhuvangiri"],
+    "Mulugu":                    ["Jayshankar Bhupalpally", "Jangaon", "Mahabubabad", "Bhadradri Kothagudem"],
+    "Bhadradri Kothagudem":      ["Mulugu", "Mahabubabad", "Khammam"],
+    "Mahabubabad":               ["Jangaon", "Mulugu", "Bhadradri Kothagudem", "Khammam", "Suryapet"],
+    "Khammam":                   ["Bhadradri Kothagudem", "Mahabubabad", "Suryapet"],
+    "Suryapet":                  ["Mahabubabad", "Khammam", "Nalgonda", "Yadadri Bhuvangiri"],
+    "Nalgonda":                  ["Suryapet", "Yadadri Bhuvangiri", "Rangareddy", "Mahabubnagar", "Nagarkurnool"],
+    "Yadadri Bhuvangiri":        ["Siddipet", "Jangaon", "Suryapet", "Nalgonda", "Medchal Malkajgiri", "Hyderabad"],
+    "Hyderabad":                 ["Medchal Malkajgiri", "Rangareddy", "Sangareddy", "Yadadri Bhuvangiri"],
+    "Rangareddy":                ["Hyderabad", "Medchal Malkajgiri", "Sangareddy", "Vikarabad", "Nalgonda", "Mahabubnagar"],
+    "Medchal Malkajgiri":        ["Medak", "Siddipet", "Yadadri Bhuvangiri", "Hyderabad", "Rangareddy", "Sangareddy"],
+    "Sangareddy":                ["Kamareddy", "Medak", "Medchal Malkajgiri", "Hyderabad", "Rangareddy", "Vikarabad"],
+    "Vikarabad":                 ["Sangareddy", "Rangareddy", "Mahabubnagar"],
+    "Mahabubnagar":              ["Rangareddy", "Vikarabad", "Nalgonda", "Nagarkurnool", "Wanaparthy", "Narayanpet"],
+    "Narayanpet":                ["Mahabubnagar", "Jogulamba Gadwal", "Wanaparthy"],
+    "Jogulamba Gadwal":          ["Narayanpet", "Wanaparthy", "Nagarkurnool"],
+    "Wanaparthy":                ["Mahabubnagar", "Narayanpet", "Jogulamba Gadwal", "Nagarkurnool"],
+    "Nagarkurnool":              ["Nalgonda", "Mahabubnagar", "Wanaparthy", "Jogulamba Gadwal"],
+    "Naryaraopet (Narayanpet)":  [],
+    "Jayshankar Bhupalpally":    ["Mancherial", "Peddapalli", "Karimnagar", "Mulugu"],
+    "Hanamkonda":                ["Karimnagar", "Siddipet", "Jangaon"]
+  },
+
+  "colors": ["Crimson", "Teal", "Gold", "Violet", "Orange"]
+}
